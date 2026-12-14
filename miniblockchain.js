@@ -9,7 +9,8 @@ function makeBlock(index, data, previousHash) {
 }
 
 const chain = [makeBlock(0, "Genesis", "0")];
-chain.push(makeBlock(1, "Sita pays Ram 50", chain[0].hash)); chain.push(makeBlock(2, "Ram pays Hari 20", chain[1].hash));  
+chain.push(makeBlock(1, "Sita pays Ram 50", chain[0].hash));
+ chain.push(makeBlock(2, "Ram pays Hari 20", chain[1].hash));  
   
 for (const b of chain) { 
   console.log(b.index, b.hash.slice(0, 10)); 
